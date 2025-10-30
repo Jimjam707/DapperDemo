@@ -48,3 +48,4 @@ C:\Users\Jimi\OneDrive\Desktop\repos\DapperDemo\obj\Debug\net8.0\refint\DapperDe
 C:\Users\Jimi\OneDrive\Desktop\repos\DapperDemo\obj\Debug\net8.0\DapperDemo.pdb
 C:\Users\Jimi\OneDrive\Desktop\repos\DapperDemo\obj\Debug\net8.0\DapperDemo.genruntimeconfig.cache
 C:\Users\Jimi\OneDrive\Desktop\repos\DapperDemo\obj\Debug\net8.0\ref\DapperDemo.dll
+C:\Users\Jimi\OneDrive\Desktop\repos\DapperDemo\obj\Debug\net8.0\DapperDemo.sourcelink.json
